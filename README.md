@@ -73,20 +73,22 @@ Software Engineer • MERN Stack Developer
 ## 💻 Coding Profiles
 
 <p align="center">
-  Improving my problem-solving abilities, mastering Data Structures and Algorithms, and staying consistent with coding practice.
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/rituvashishth/" target="_blank">
+  <a href="https://leetcode.com/u/rituvashishth/">
     <img src="https://img.shields.io/badge/LeetCode-Ritu_Vashishth-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <a href="https://codolio.com/profile/ritu87" target="_blank">
+  <a href="https://codolio.com/profile/ritu87">
     <img src="https://img.shields.io/badge/Codolio-Ritu_Vashishth-242424?style=for-the-badge" />
   </a>
 </p>
 
+---
+
+## 📊 LeetCode Statistics
+
 <p align="center">
-  <i>One problem at a time, one step closer to becoming a better engineer.</i>
+  <a href="https://leetcode.com/u/rituvashishth/">
+    <img src="./leetcode-stats.svg" alt="LeetCode Statistics" width="650" />
+  </a>
 </p>
 
 ---
@@ -109,13 +111,6 @@ I am particularly interested in Full Stack Development, Software Engineering, Pr
 
 ---
 
-## 🌱 Philosophy
-
-> Keep Learning. Keep Growing. Keep Building.
-
-Consistency, curiosity, and continuous learning are the foundations of meaningful progress.
-
----
 
 ## 🌐 Connect With Me
 
