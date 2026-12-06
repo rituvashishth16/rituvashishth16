@@ -1,0 +1,51 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="650" height="350" viewBox="0 0 650 350">
+
+  <rect x="1" y="1" width="648" height="348"
+        rx="16" fill="#0D1117" stroke="#30363D"/>
+
+  <g font-family="Arial, Helvetica, sans-serif"
+     text-anchor="middle">
+
+    <text x="325" y="37" font-size="21"
+          font-weight="bold" fill="#58A6FF">
+      LeetCode Statistics
+    </text>
+
+    <rect x="20" y="58" width="295" height="118"
+          rx="12" fill="#161B22" stroke="#30363D"/>
+
+    <rect x="335" y="58" width="295" height="118"
+          rx="12" fill="#161B22" stroke="#30363D"/>
+
+    <rect x="20" y="190" width="295" height="118"
+          rx="12" fill="#161B22" stroke="#30363D"/>
+
+    <rect x="335" y="190" width="295" height="118"
+          rx="12" fill="#161B22" stroke="#30363D"/>
+
+    <g font-size="38" font-weight="bold" fill="#58A6FF">
+      <text x="167" y="115">213</text>
+      <text x="482" y="115">187</text>
+      <text x="167" y="247">6</text>
+      <text x="482" y="247">1456</text>
+    </g>
+
+    <g font-size="16" fill="#E6EDF3">
+      <text x="167" y="145">Questions Solved</text>
+      <text x="482" y="145">Active Days</text>
+      <text x="167" y="277">Contests Attended</text>
+      <text x="482" y="277">Contest Rating</text>
+    </g>
+
+    <text x="482" y="296" font-size="11" fill="#8B949E">
+      Max Rating: 1500
+    </text>
+
+    <text x="325" y="334" font-size="12" fill="#8B949E">
+      LeetCode | @rituvashishth
+    </text>
+
+  </g>
+</svg>
